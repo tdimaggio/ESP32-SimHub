@@ -160,7 +160,6 @@ FullLoopbackStream incomingStream;
 #include <SPI.h>
 #include "Arduino.h"
 #include <Wire.h>
-#include "Adafruit_GFX.h"
 #include "FlowSerialRead.h"
 #include "setPwmFrequency.h"
 #include "SHDebouncer.h"
