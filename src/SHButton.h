@@ -2,7 +2,6 @@
 #define __SHBUTTON_H__
 
 #include <Arduino.h>
-#include "SHFastIO.h"
 
 typedef void(*SHButtonChanged) (int, byte);
 

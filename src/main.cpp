@@ -956,7 +956,9 @@ byte g_6c595fontArray[] = {
 byte g_6c595LEDarray; //computed order that will be sent to the LED display
 #endif
 
+#ifdef INCLUDE_LEDBACKPACK
 #include "SHLedsBackpack.h"
+#endif
 
 #ifdef INCLUDE_74HC595_GEAR_DISPLAY
 void RS_74HC595_SendData(byte data) {
